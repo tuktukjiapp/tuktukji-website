@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.title">TukTukJi App | Set where you go. Set what you pay.</title>
+  <meta name="description" data-i18n-attr="content:meta.description" content="TukTukJi is the tuk-tuk app for Baalbek. Set your destination and your price, nearby tuk-tuks see it, you pick who comes. Launching soon.">
+  <meta name="theme-color" content="#0B0B0B">
+  <meta property="og:title" content="TukTukJi App | Set where you go. Set what you pay.">
+  <meta property="og:description" content="The tuk-tuk app for Baalbek. You set the price, you pick who comes.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/og.jpg">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- Inline icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <!-- Icons: Lucide (stroke), Ionicons + Material Community Icons (filled), same sets as the app -->
+    <symbol id="i-arrow" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /></g></symbol>
+    <symbol id="i-tour" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 18v-7" /> <path d="M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z" /> <path d="M14 18v-7" /> <path d="M18 18v-7" /> <path d="M3 22h18" /> <path d="M6 18v-7" /></g></symbol>
+    <symbol id="i-delivery" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z" /> <path d="M12 22V12" /> <polyline points="3.29 7 12 12 20.71 7" /> <path d="m7.5 4.27 9 5.15" /></g></symbol>
+    <symbol id="i-schedule" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 2v3" /> <path d="M17 15.5v1.7l1 .625" /> <path d="M21 8.936V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.935" /> <path d="M3 9h9.873" /> <path d="M8 2v3" /> <circle cx="17" cy="17" r="5" /></g></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></g></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></g></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" /> <rect x="2" y="4" width="20" height="16" rx="2" /></g></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16" /> <path d="M4 12h16" /> <path d="M4 19h16" /></g></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" /> <path d="M12 5v14" /></g></symbol>
+    <symbol id="i-ride" viewBox="0 0 24 24"><g fill="currentColor" stroke="none"><path d="M20 14.05V12.73C20 12.26 19.84 11.8 19.54 11.44L15.6 6.72C15.22 6.26 14.66 6 14.06 6H4C2.9 6 2 6.9 2 8V15C2 16.1 2.9 17 4 17H4.05C4.28 18.14 5.29 19 6.5 19S8.72 18.14 8.95 17H17.05C17.28 18.14 18.29 19 19.5 19C20.88 19 22 17.88 22 16.5C22 15.29 21.14 14.28 20 14.05M3.5 8C3.5 7.73 3.73 7.5 4 7.5H7V12H3.5V8M6.5 17.5C5.95 17.5 5.5 17.05 5.5 16.5S5.95 15.5 6.5 15.5 7.5 15.95 7.5 16.5 7.05 17.5 6.5 17.5M13 15.5H9V14H11V12H9V7.5H13V15.5M15 8.34L18.05 12H15V8.34M19.5 17.5C18.95 17.5 18.5 17.05 18.5 16.5S18.95 15.5 19.5 15.5 20.5 15.95 20.5 16.5 20.05 17.5 19.5 17.5Z" /></g></symbol>
+    <symbol id="i-apple" viewBox="0 0 512 512"><g fill="currentColor" stroke="none"><path d="M349.13 136.86c-40.32 0-57.36 19.24-85.44 19.24-28.79 0-50.75-19.1-85.69-19.1-34.2 0-70.67 20.88-93.83 56.45-32.52 50.16-27 144.63 25.67 225.11 18.84 28.81 44 61.12 77 61.47h.6c28.68 0 37.2-18.78 76.67-19h.6c38.88 0 46.68 18.89 75.24 18.89h.6c33-.35 59.51-36.15 78.35-64.85 13.56-20.64 18.6-31 29-54.35-76.19-28.92-88.43-136.93-13.08-178.34-23-28.8-55.32-45.48-85.79-45.48Z"/><path d="M340.25 32c-24 1.63-52 16.91-68.4 36.86-14.88 18.08-27.12 44.9-22.32 70.91h1.92c25.56 0 51.72-15.39 67-35.11 14.72-18.77 25.88-45.37 21.8-72.66"/></g></symbol>
+    <symbol id="i-play" viewBox="0 0 512 512"><g fill="currentColor" stroke="none"><path d="M48 59.49v393a4.33 4.33 0 0 0 7.37 3.07L260 256 55.37 56.42A4.33 4.33 0 0 0 48 59.49M345.8 174 89.22 32.64l-.16-.09c-4.42-2.4-8.62 3.58-5 7.06l201.13 192.32ZM84.08 472.39c-3.64 3.48.56 9.46 5 7.06l.16-.09L345.8 338l-60.61-57.95ZM449.38 231l-71.65-39.46L310.36 256l67.37 64.43L449.38 281c19.49-10.77 19.49-39.23 0-50"/></g></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 512 512"><g fill="currentColor" stroke="none"><path d="M414.73 97.1A222.14 222.14 0 0 0 256.94 32C134 32 33.92 131.58 33.87 254a220.6 220.6 0 0 0 29.78 111L32 480l118.25-30.87a223.6 223.6 0 0 0 106.6 27h.09c122.93 0 223-99.59 223.06-222A220.18 220.18 0 0 0 414.73 97.1M256.94 438.66h-.08a185.75 185.75 0 0 1-94.36-25.72l-6.77-4-70.17 18.32 18.73-68.09-4.41-7A183.46 183.46 0 0 1 71.53 254c0-101.73 83.21-184.5 185.48-184.5a185 185 0 0 1 185.33 184.64c-.04 101.74-83.21 184.52-185.4 184.52m101.69-138.19c-5.57-2.78-33-16.2-38.08-18.05s-8.83-2.78-12.54 2.78-14.4 18-17.65 21.75-6.5 4.16-12.07 1.38-23.54-8.63-44.83-27.53c-16.57-14.71-27.75-32.87-31-38.42s-.35-8.56 2.44-11.32c2.51-2.49 5.57-6.48 8.36-9.72s3.72-5.56 5.57-9.26.93-6.94-.46-9.71-12.54-30.08-17.18-41.19c-4.53-10.82-9.12-9.35-12.54-9.52-3.25-.16-7-.2-10.69-.2a20.53 20.53 0 0 0-14.86 6.94c-5.11 5.56-19.51 19-19.51 46.28s20 53.68 22.76 57.38 39.3 59.73 95.21 83.76a323 323 0 0 0 31.78 11.68c13.35 4.22 25.5 3.63 35.1 2.2 10.71-1.59 33-13.42 37.63-26.38s4.64-24.06 3.25-26.37-5.11-3.71-10.69-6.48" fill-rule="evenodd"/></g></symbol>
+    <symbol id="i-instagram" viewBox="0 0 512 512"><g fill="currentColor" stroke="none"><path d="M349.33 69.33a93.62 93.62 0 0 1 93.34 93.34v186.66a93.62 93.62 0 0 1-93.34 93.34H162.67a93.62 93.62 0 0 1-93.34-93.34V162.67a93.62 93.62 0 0 1 93.34-93.34zm0-37.33H162.67C90.8 32 32 90.8 32 162.67v186.66C32 421.2 90.8 480 162.67 480h186.66C421.2 480 480 421.2 480 349.33V162.67C480 90.8 421.2 32 349.33 32"/><path d="M377.33 162.67a28 28 0 1 1 28-28 27.94 27.94 0 0 1-28 28M256 181.33A74.67 74.67 0 1 1 181.33 256 74.75 74.75 0 0 1 256 181.33m0-37.33a112 112 0 1 0 112 112 112 112 0 0 0-112-112"/></g></symbol>
+    <symbol id="i-facebook" viewBox="0 0 512 512"><g fill="currentColor" stroke="none"><path fill-rule="evenodd" d="M480 257.35c0-123.7-100.3-224-224-224s-224 100.3-224 224c0 111.8 81.9 204.47 189 221.29V322.12h-56.89v-64.77H221V208c0-56.13 33.45-87.16 84.61-87.16 24.51 0 50.15 4.38 50.15 4.38v55.13H327.5c-27.81 0-36.51 17.26-36.51 35v42h62.12l-9.92 64.77H291v156.54c107.1-16.81 189-109.48 189-221.31"/></g></symbol>
+    <symbol id="i-tiktok" viewBox="0 0 512 512"><g fill="currentColor" stroke="none"><path d="M412.19 118.66a109 109 0 0 1-9.45-5.5 133 133 0 0 1-24.27-20.62c-18.1-20.71-24.86-41.72-27.35-56.43h.1C349.14 23.9 350 16 350.13 16h-82.44v318.78c0 4.28 0 8.51-.18 12.69 0 .52-.05 1-.08 1.56 0 .23 0 .47-.05.71v.18a70 70 0 0 1-35.22 55.56 68.8 68.8 0 0 1-34.11 9c-38.41 0-69.54-31.32-69.54-70s31.13-70 69.54-70a68.9 68.9 0 0 1 21.41 3.39l.1-83.94a153.14 153.14 0 0 0-118 34.52 161.8 161.8 0 0 0-35.3 43.53c-3.48 6-16.61 30.11-18.2 69.24-1 22.21 5.67 45.22 8.85 54.73v.2c2 5.6 9.75 24.71 22.38 40.82A167.5 167.5 0 0 0 115 470.66v-.2l.2.2c39.91 27.12 84.16 25.34 84.16 25.34 7.66-.31 33.32 0 62.46-13.81 32.32-15.31 50.72-38.12 50.72-38.12a158.5 158.5 0 0 0 27.64-45.93c7.46-19.61 9.95-43.13 9.95-52.53V176.49c1 .6 14.32 9.41 14.32 9.41s19.19 12.3 49.13 20.31c21.48 5.7 50.42 6.9 50.42 6.9v-81.84c-10.14 1.1-30.73-2.1-51.81-12.61"/></g></symbol>
+  </defs>
+</svg>
+
+<header class="site-header" id="top">
+  <div class="container nav">
+    <a href="#top" class="logo" aria-label="TukTukJi App">
+      <span class="logo-badge"><img src="assets/img/logo-on-lime.svg" alt=""></span><span class="wordmark">TukTukJi <span class="wm-light">App</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Main">
+      <a href="#services" data-i18n="nav.services">Services</a>
+      <a href="#how" data-i18n="nav.how">How it works</a>
+      <a href="#drivers" data-i18n="nav.drivers">Drive with us</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <div class="lang-switch">
+        <a href="?lang=en" data-lang="en" class="active">EN</a>
+        <a href="?lang=ar" data-lang="ar">عربي</a>
+        <a href="?lang=fr" data-lang="fr">FR</a>
+      </div>
+      <a href="#download" class="btn btn-primary btn-sm hide-mobile"><span data-i18n="nav.cta">Get the app</span><svg class="icon icon-arrow"><use href="#i-arrow"/></svg></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><svg class="icon"><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- HERO. Add assets/img/hero-photo.jpg to show a full-screen photo instead of the pixel map. -->
+  <section class="hero" id="hero">
+    <div class="hero-map"><img class="hero-map-img" src="assets/img/hero.svg" alt="" data-i18n-attr="alt:hero.map_alt"></div>
+    <div class="hero-lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="container hero-inner">
+      <span class="tag tag-light"><span class="sq"></span><span data-i18n="hero.badge">Launching soon in Baalbek</span></span>
+      <h1 class="reveal" data-i18n-html="hero.title">Set where you go.<br><strong>Set what you pay.</strong></h1>
+      <p class="hero-sub reveal" data-i18n="hero.subtitle">Nearby tuk-tuks see your offer. You pick who comes. The tuk-tuk app made in Baalbek.</p>
+    </div>
+    <div class="hero-foot">
+      <div class="hero-bar"></div>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="intro" id="intro">
+    <div class="container intro-grid">
+      <div class="intro-title reveal">
+        <h2 class="display"><span data-i18n="intro.l1">Hello.</span><br><span data-i18n="intro.l2">We are</span><br><strong data-i18n="intro.l3">TukTukJi.</strong></h2>
+      </div>
+      <div class="intro-text reveal">
+        <p class="lead" data-i18n="intro.text">TukTukJi is the tuk-tuk app made in Baalbek.</p>
+        <a href="#download" class="btn btn-primary"><span data-i18n="intro.cta">Get early access</span><svg class="icon icon-arrow"><use href="#i-arrow"/></svg></a>
+        <div class="stores">
+          <a class="store-btn disabled" data-store="appStore" aria-disabled="true"><svg class="icon store-logo"><use href="#i-apple"/></svg><span class="store-txt"><small data-i18n="stores.soon">Coming soon</small><strong data-i18n="stores.ios">App Store</strong></span></a>
+          <a class="store-btn disabled" data-store="googlePlay" aria-disabled="true"><svg class="icon store-logo"><use href="#i-play"/></svg><span class="store-txt"><small data-i18n="stores.soon">Coming soon</small><strong data-i18n="stores.android">Google Play</strong></span></a>
+        </div>
+      </div>
+    </div>
+    <div class="intro-underline reveal"></div>
+
+    <div class="container" id="services">
+      <div class="cols">
+        <div class="col reveal" style="--d:0ms">
+          <div class="col-icon"><svg class="icon"><use href="#i-ride"/></svg></div>
+          <p data-i18n="services.items.0.text"></p>
+          <a href="#download" class="link-arrow"><span data-i18n="services.items.0.title"></span><svg class="icon icon-arrow"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="col reveal" style="--d:90ms">
+          <div class="col-icon"><svg class="icon"><use href="#i-tour"/></svg></div>
+          <p data-i18n="services.items.1.text"></p>
+          <a href="#download" class="link-arrow"><span data-i18n="services.items.1.title"></span><svg class="icon icon-arrow"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="col reveal" style="--d:180ms">
+          <div class="col-icon"><svg class="icon"><use href="#i-delivery"/></svg></div>
+          <p data-i18n="services.items.2.text"></p>
+          <a href="#download" class="link-arrow"><span data-i18n="services.items.2.title"></span><svg class="icon icon-arrow"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="col reveal" style="--d:270ms">
+          <div class="col-icon"><svg class="icon"><use href="#i-schedule"/></svg></div>
+          <p data-i18n="services.items.3.text"></p>
+          <a href="#download" class="link-arrow"><span data-i18n="services.items.3.title"></span><svg class="icon icon-arrow"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BANNER + STATS. Image: assets/img/banner.jpg -->
+  <section class="banner-section">
+    <div class="container">
+      <div class="banner reveal slot" data-slot="banner"><img class="banner-img" src="assets/img/banner.jpg" alt=""></div>
+      <div class="stats">
+        <div class="stat reveal" style="--d:0ms"><b data-i18n="stats.0.v"></b><span class="stat-bar"></span><small data-i18n="stats.0.l"></small></div>
+        <div class="stat reveal" style="--d:90ms"><b data-i18n="stats.1.v"></b><span class="stat-bar"></span><small data-i18n="stats.1.l"></small></div>
+        <div class="stat reveal" style="--d:180ms"><b data-i18n="stats.2.v"></b><span class="stat-bar"></span><small data-i18n="stats.2.l"></small></div>
+        <div class="stat reveal" style="--d:270ms"><b data-i18n="stats.3.v"></b><span class="stat-bar"></span><small data-i18n="stats.3.l"></small></div>
+      </div>
+      <div class="ruler" aria-hidden="true" id="ruler"></div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="dark-section" id="how">
+    <div class="container">
+      <div class="split-head">
+        <div class="reveal"><h2 class="display-md" data-i18n="how.title"></h2><span class="title-bar"></span></div>
+        <p class="reveal" data-i18n="hero.subtitle"></p>
+      </div>
+      <div class="cards">
+        <article class="card card-lime reveal" style="--d:0ms">
+          <span class="tag tag-dark"><span class="sq"></span><span data-i18n="tags.step">Step</span>&nbsp;1</span>
+          <b class="card-num">01</b>
+          <h3 data-i18n="how.steps.0.title"></h3>
+          <p data-i18n="how.steps.0.text"></p>
+        </article>
+        <article class="card reveal" style="--d:100ms">
+          <span class="tag"><span class="sq"></span><span data-i18n="tags.step">Step</span>&nbsp;2</span>
+          <b class="card-num">02</b>
+          <h3 data-i18n="how.steps.1.title"></h3>
+          <p data-i18n="how.steps.1.text"></p>
+        </article>
+        <article class="card reveal" style="--d:200ms">
+          <span class="tag"><span class="sq"></span><span data-i18n="tags.step">Step</span>&nbsp;3</span>
+          <b class="card-num">03</b>
+          <h3 data-i18n="how.steps.2.title"></h3>
+          <p data-i18n="how.steps.2.text"></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section class="section" id="why">
+    <div class="container">
+      <div class="split-head">
+        <div class="reveal"><h2 class="display-md" data-i18n="why.title"></h2><span class="title-bar"></span></div>
+      </div>
+      <div class="cols cols-why">
+        <div class="col reveal" style="--d:0ms"><b class="col-num">01</b><h3 data-i18n="why.items.0.title"></h3><p data-i18n="why.items.0.text"></p></div>
+        <div class="col reveal" style="--d:90ms"><b class="col-num">02</b><h3 data-i18n="why.items.1.title"></h3><p data-i18n="why.items.1.text"></p></div>
+        <div class="col reveal" style="--d:180ms"><b class="col-num">03</b><h3 data-i18n="why.items.2.title"></h3><p data-i18n="why.items.2.text"></p></div>
+        <div class="col reveal" style="--d:270ms"><b class="col-num">04</b><h3 data-i18n="why.items.3.title"></h3><p data-i18n="why.items.3.text"></p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DRIVERS. Image: assets/img/driver.jpg -->
+  <section class="drivers" id="drivers">
+    <div class="drivers-media reveal slot" data-slot="driver"><img class="driver-img" src="assets/img/driver.jpg" alt=""></div>
+    <div class="drivers-body">
+      <span class="tag"><span class="sq"></span><span data-i18n="drivers.kicker"></span></span>
+      <h2 class="display-md reveal" data-i18n="drivers.title"></h2>
+      <span class="title-bar"></span>
+      <p class="lead reveal" data-i18n="drivers.text"></p>
+      <ul class="checklist">
+        <li><svg class="icon"><use href="#i-check"/></svg><span data-i18n="drivers.points.0"></span></li>
+        <li><svg class="icon"><use href="#i-check"/></svg><span data-i18n="drivers.points.1"></span></li>
+        <li><svg class="icon"><use href="#i-check"/></svg><span data-i18n="drivers.points.2"></span></li>
+      </ul>
+      <div class="reqs">
+        <span class="reqs-title" data-i18n="drivers.req_title"></span>
+        <ul>
+          <li><span class="sq"></span><span data-i18n="drivers.reqs.0"></span></li>
+          <li><span class="sq"></span><span data-i18n="drivers.reqs.1"></span></li>
+          <li><span class="sq"></span><span data-i18n="drivers.reqs.2"></span></li>
+          <li><span class="sq"></span><span data-i18n="drivers.reqs.3"></span></li>
+        </ul>
+      </div>
+      <a href="#download" class="btn btn-dark"><span data-i18n="drivers.cta"></span><svg class="icon icon-arrow"><use href="#i-arrow"/></svg></a>
+    </div>
+  </section>
+
+  <!-- GET THE APP -->
+  <section class="section section-grey" id="download">
+    <div class="container split-form">
+      <div class="reveal">
+        <span class="tag"><span class="sq"></span><span data-i18n="download.kicker"></span></span>
+        <h2 class="display-md" data-i18n="download.title"></h2>
+        <span class="title-bar"></span>
+        <p class="lead" data-i18n="download.text"></p>
+      </div>
+      <div class="download-box reveal">
+        <div class="stores stores-lg">
+          <a class="store-btn disabled" data-store="appStore" aria-disabled="true"><svg class="icon store-logo"><use href="#i-apple"/></svg><span class="store-txt"><small data-i18n="stores.soon">Coming soon</small><strong data-i18n="stores.ios">App Store</strong></span></a>
+          <a class="store-btn disabled" data-store="googlePlay" aria-disabled="true"><svg class="icon store-logo"><use href="#i-play"/></svg><span class="store-txt"><small data-i18n="stores.soon">Coming soon</small><strong data-i18n="stores.android">Google Play</strong></span></a>
+        </div>
+        <a class="btn btn-dark" data-cfg="instagram" href="#" target="_blank" rel="noopener"><svg class="icon"><use href="#i-instagram"/></svg><span data-i18n="download.follow"></span><svg class="icon icon-arrow"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container split-form">
+      <div class="reveal"><h2 class="display-md" data-i18n="faq.title"></h2><span class="title-bar"></span></div>
+      <div class="faq">
+        <details class="reveal"><summary><span data-i18n="faq.items.0.q"></span><span class="faq-toggle" aria-hidden="true"></span></summary><p data-i18n="faq.items.0.a"></p></details>
+        <details class="reveal"><summary><span data-i18n="faq.items.1.q"></span><span class="faq-toggle" aria-hidden="true"></span></summary><p data-i18n="faq.items.1.a"></p></details>
+        <details class="reveal"><summary><span data-i18n="faq.items.2.q"></span><span class="faq-toggle" aria-hidden="true"></span></summary><p data-i18n="faq.items.2.a"></p></details>
+        <details class="reveal"><summary><span data-i18n="faq.items.3.q"></span><span class="faq-toggle" aria-hidden="true"></span></summary><p data-i18n="faq.items.3.a"></p></details>
+        <details class="reveal"><summary><span data-i18n="faq.items.4.q"></span><span class="faq-toggle" aria-hidden="true"></span></summary><p data-i18n="faq.items.4.a"></p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="dark-section" id="contact">
+    <div class="container split-form">
+      <div class="reveal">
+        <h2 class="display-md" data-i18n="contact.title"></h2>
+        <span class="title-bar"></span>
+        <p class="lead" data-i18n="contact.text"></p>
+      </div>
+      <ul class="contact-rows reveal">
+        <li><a data-cfg="whatsapp" href="#" target="_blank" rel="noopener"><svg class="icon"><use href="#i-whatsapp"/></svg><span data-i18n="contact.whatsapp"></span><svg class="icon icon-arrow"><use href="#i-arrow"/></svg></a></li>
+        <li><a data-cfg="phone" href="#"><svg class="icon"><use href="#i-phone"/></svg><span class="cfg-text" dir="ltr"></span><svg class="icon icon-arrow"><use href="#i-arrow"/></svg></a></li>
+        <li><a data-cfg="email" href="#"><svg class="icon"><use href="#i-mail"/></svg><span class="cfg-text"></span><svg class="icon icon-arrow"><use href="#i-arrow"/></svg></a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-bar"></div>
+  <div class="container footer-grid">
+    <div>
+      <div class="logo"><span class="logo-badge"><img src="assets/img/logo-on-lime.svg" alt=""></span><span class="wordmark">TukTukJi <span class="wm-light">App</span></span></div>
+      <p data-i18n="footer.tagline"></p>
+    </div>
+    <nav class="footer-links">
+      <a href="#services" data-i18n="nav.services"></a>
+      <a href="#how" data-i18n="nav.how"></a>
+      <a href="#drivers" data-i18n="nav.drivers"></a>
+      <a href="#faq" data-i18n="nav.faq"></a>
+      <a href="#contact" data-i18n="nav.contact"></a>
+    </nav>
+    <nav class="footer-links">
+      <a href="terms.html" data-i18n="footer.terms">Terms of Use</a>
+      <a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a>
+    </nav>
+    <div class="socials" id="socials"></div>
+    <p class="copy">© <span id="year"></span> TukTukJi App. <span data-i18n="footer.rights"></span></p>
+  </div>
+</footer>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
