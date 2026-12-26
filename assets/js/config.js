@@ -2,8 +2,8 @@
 window.TTJ_CONFIG = {
   launchDate: '2027-01-15T10:00:00+02:00', // countdown target (Beirut time)
 
-  phone:     '+961 00 000 000',
-  whatsapp:  '96100000000',                // digits only, with country code (used by the WhatsApp button)
+  phone:     '+961 76 316 145',
+  whatsapp:  '96176316145',                // digits only, with country code (used by the WhatsApp button)
   email:     'tuktukjiapp@gmail.com',
   instagram: 'https://instagram.com/tuktukji',
   facebook:  'https://facebook.com/tuktukji',
