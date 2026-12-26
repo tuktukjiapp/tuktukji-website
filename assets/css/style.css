@@ -292,6 +292,7 @@ p { margin: 0 0 1rem; }
 .contact-rows li { border-bottom: 1px solid rgba(255,255,255,.3); }
 .contact-rows a { display: flex; align-items: center; gap: 1rem; padding: 1.4rem 0; text-decoration: none; font-size: clamp(1.1rem, 2vw, 1.45rem); font-weight: 500; transition: color .2s, padding .2s; }
 .contact-rows a span { flex: 1; }
+[dir="rtl"] .contact-rows a span[dir="ltr"] { text-align: right; }
 .contact-rows a .icon { width: 1.3em; height: 1.3em; color: var(--lime); }
 .contact-rows a:hover { color: var(--lime); padding-inline-start: .6rem; }
 
